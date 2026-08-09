@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "A modern, responsive developer portfolio website featuring a hero section, interactive project showcase, skill matrix, work history, live interactive contact form, resume viewer, and theme switcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
